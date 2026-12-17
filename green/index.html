@@ -6,7 +6,7 @@
 <title>מילוי אוטומטי של תקן ירוק לבנייני מגורים</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--red:#c8202f;--orange:#f07a24;--ink:#1f2328;--muted:#5f6670;--line:#d5d9de;--bg:#f4f5f7;--ok:#1d7a3a;--h:40px;color-scheme:light}
+:root{--red:#c8202f; --redfill:#d65863;--orange:#f07a24;--ink:#1f2328;--muted:#5f6670;--line:#d5d9de;--bg:#f4f5f7;--ok:#1d7a3a;--h:40px;color-scheme:light}
 *{box-sizing:border-box}
 html,body{margin:0;overflow-x:hidden;background:var(--bg);color:var(--ink);font-family:"Rubik","Segoe UI",Arial,"Noto Sans Hebrew",sans-serif;font-size:15px;direction:rtl}
 /* ממשק אחיד טיקטין: כותרת + סרגל כפתורים בשורה אחת */
@@ -31,7 +31,7 @@ header{flex-wrap:wrap;row-gap:4px}
 .rb:hover{background:var(--bg);border-color:var(--line)}
 .rb:focus-visible,.fz button:focus-visible{outline:2px solid var(--red);outline-offset:1px}
 .rb:disabled{opacity:.45;cursor:not-allowed}
-.rb.main{background:var(--red);color:#fff}
+.rb.main{background:var(--redfill);color:#fff}
 .rb.main svg{stroke:#fff}
 .rb.main:hover{background:#a31724;border-color:#a31724}
 .rb.go{background:#fff4e8;border-color:var(--orange)}
@@ -40,7 +40,7 @@ header{flex-wrap:wrap;row-gap:4px}
 main{padding:14px 16px;display:flex;flex-direction:column;gap:14px}
 .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}
 .card h2{font-size:16px;margin:0 0 10px;display:flex;align-items:center;gap:8px}
-.card h2 .num{background:var(--red);color:#fff;border-radius:50%;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;font-size:14px;flex:none}
+.card h2 .num{background:var(--redfill);color:#fff;border-radius:50%;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;font-size:14px;flex:none}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:end}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.grid{grid-template-columns:1fr}}
@@ -51,7 +51,7 @@ main{padding:14px 16px;display:flex;flex-direction:column;gap:14px}
 .inp input:focus,.inp select:focus{outline:2px solid #f3b38a;border-color:var(--orange)}
 .inp input[readonly]{background:#f6f7f8}
 .inp .x{position:absolute;left:6px;top:50%;transform:translateY(-50%);width:20px;height:20px;border:0;border-radius:50%;background:#e9ecef;color:#555;font-size:13px;line-height:20px;text-align:center;cursor:pointer;padding:0}
-.inp .x:hover{background:var(--red);color:#fff}
+.inp .x:hover{background:var(--redfill);color:#fff}
 .drop{border:2px dashed #b9c0c8;border-radius:10px;background:#fff;padding:16px;text-align:center;cursor:pointer;font-size:15px}
 .drop:hover,.drop.over{border-color:var(--red);background:#fff6f6}
 .msg{border-radius:8px;padding:10px 12px;line-height:1.6}
@@ -103,7 +103,7 @@ header,.ribbon,main{zoom:1}
 <header>
   <img id="logo" alt="טיקטין תכנון חשמל">
   <h1>מילוי אוטומטי של תקן ירוק לבנייני מגורים</h1>
-  <span class="ver">גרסה 1.11 · עודכן 07.12.2026</span>
+  <span class="ver">גרסה 1.12 · עודכן 17.12.2026</span>
   <div class="fz" role="group" aria-label="גודל הטופס" title="שינוי גודל הטופס בלבד – הדפדפן לא מושפע">
     <button id="fzMinus" title="הקטנת הטופס">−</button>
     <button id="fzVal" title="חזרה לגודל רגיל (100%)">100%</button>
